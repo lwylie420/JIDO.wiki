@@ -1,0 +1,1 @@
+![](https://github.com/lwylie420/JIDO/blob/main/pictures/Register.png)
