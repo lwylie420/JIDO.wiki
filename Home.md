@@ -10,4 +10,3 @@ Welcome to the JIDO wiki!
 
 [Update sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Update.png)
 
-[Update sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Delete.png)
