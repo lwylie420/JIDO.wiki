@@ -8,3 +8,5 @@ Welcome to the JIDO wiki!
 
 [Retrieve sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Retrieve.png)
 
+[Update sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Update.png)
+
