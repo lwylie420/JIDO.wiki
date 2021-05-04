@@ -6,7 +6,7 @@ Welcome to the JIDO wiki!
 
 [Register sequence diagram](https://github.com/lwylie420/JIDO/wiki/Register-sequence-diagram)
 
-[Functional Requirements Register/Create]
+[Functional Requirements Create](https://github.com/lwylie420/JIDO/wiki/Functional-Requirements-Create/_edit)
 
 [Retrieve sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Retrieve.png)
 
