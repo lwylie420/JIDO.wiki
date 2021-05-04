@@ -10,6 +10,8 @@ Welcome to the JIDO wiki!
 
 [Retrieve sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Retrieve.png)
 
+[Functional Requirements Retrieve](https://github.com/lwylie420/JIDO/wiki/Functional-Requirements-Retrieve)
+
 [Update sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Update.png)
 
 [Delete sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Delete.png)
