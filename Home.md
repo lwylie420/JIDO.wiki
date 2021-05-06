@@ -17,3 +17,5 @@ Welcome to the JIDO wiki!
 [Functional Requirements Update](https://github.com/lwylie420/JIDO/wiki/Functional-Requirements-Update)
 
 [Delete sequence diagram](https://github.com/lwylie420/JIDO/blob/main/pictures/Delete.png)
+
+[Functional Requirements Delete](https://github.com/lwylie420/JIDO/wiki/Functional-Requirements-Delete)
